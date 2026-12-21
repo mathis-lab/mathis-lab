@@ -22,4 +22,4 @@ Je conçois des plateformes data de bout en bout : de l'ingestion au datamart, d
 `Python` `TypeScript` `SQL` `dbt` `PostgreSQL` `Flink` `FastAPI` `GraphQL` `React / Expo` `scikit-learn` `LightGBM` `Kubernetes` `GitHub Actions` `MCP`
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/mathisgarcia) · Master 2 Statistiques (Toulouse School of Economics) · Ingénieur Toulouse INP
+[LinkedIn](https://www.linkedin.com/in/mathisgarcia) · Ingénieur Toulouse INP · Master 2 Statistiques (Toulouse School of Economics)
