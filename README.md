@@ -13,10 +13,10 @@ Je conçois des plateformes data de bout en bout : de l'ingestion au datamart, d
 ### Projets personnels
 | Projet | En bref | Stack |
 |---|---|---|
-| **Fuel Watch** | Prix des carburants des ~10 000 stations françaises, rafraîchis toutes les 10 min, et prévision J+7 (LightGBM vs modèle naïf, backtest, MLflow) | dbt · PostgreSQL · LightGBM · MLflow · React · GraphQL |
-| **Legidata** | Entrepôt open data du parcours des lois (Assemblée, Sénat, Journal officiel), servi par API et serveur MCP | Python · dbt · FastAPI · Preact · MCP |
-| **Homelab Talos** | Cluster Kubernetes en GitOps exposant des serveurs MCP protégés par OAuth pour piloter l'infra par des agents IA | Talos · Cilium · Longhorn · Pomerium · Grafana |
-| **ollama-lab** | LLM MoE 35B auto-hébergé sur GPU grand public (12 Go de VRAM) | Ollama · Open WebUI · SearXNG |
+| [Fuel Watch](https://github.com/mathis-lab/fuel-watch) | Prix des carburants des ~10 000 stations françaises, rafraîchis toutes les 10 min, et prévision J+7 (LightGBM vs modèle naïf, backtest, MLflow) | dbt · PostgreSQL · LightGBM · MLflow · React · GraphQL |
+| [Legidata](https://github.com/mathis-lab/legidata-opendata) | Entrepôt open data du parcours des lois (Assemblée, Sénat, Journal officiel), servi par API et serveur MCP | Python · dbt · FastAPI · Preact · MCP |
+| [Homelab Talos](https://github.com/mathis-lab/homelab-talos) | Cluster Kubernetes en GitOps exposant des serveurs MCP protégés par OAuth pour piloter l'infra par des agents IA | Talos · Cilium · Longhorn · Pomerium · Grafana |
+| [Ollama self-hosted](https://github.com/mathis-lab/ollama-selfhosted) | LLM MoE 35B auto-hébergé sur GPU grand public (12 Go de VRAM) | Ollama · Open WebUI · SearXNG |
 
 ### Stack
 `Python` `TypeScript` `SQL` `dbt` `PostgreSQL` `Flink` `FastAPI` `GraphQL` `React / Expo` `scikit-learn` `LightGBM` `Kubernetes` `GitHub Actions` `MCP`
